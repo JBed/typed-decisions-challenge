@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "typed-decisions"
+version = "0.1.0"
+description = "5-fold CV, single-checkpoint LoRA soup/refit, and 2-family ensemble pipeline for LocalLLaMA/typed-decisions."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "torch>=2.3.0",
+    "numpy>=1.26.0",
+    "scipy>=1.11.0",
+    "scikit-learn>=1.4.0",
+    "datasets>=2.20.0",
+    "pyarrow>=15.0.0",
+    "pandas>=2.1.0",
+    "huggingface_hub>=0.25.0",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "transformers>=4.51.0",
+    "peft>=0.14.0",
+    "accelerate>=1.0.0",
+    "safetensors>=0.4.5",
+    "tqdm>=4.66.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "transformers>=4.51.0",
+    "tokenizers>=0.20.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["typed_decisions*"]

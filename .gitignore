@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Outputs & Checkpoints
+outputs/
+checkpoints/
+runs/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+
+# Data / Cache
+.cache/
+data/
+*.parquet
+predictions.jsonl
+results.json
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+*:Zone.Identifier
+.vscode/
+.idea/
